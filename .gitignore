@@ -6,3 +6,6 @@ __pycache__/
 *.zip
 tmp/
 .DS_Store
+drive_shared
+*.gdoc
+*.gsheet
