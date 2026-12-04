@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/badge/Architecture-Diime--Ops%20v1.1-orange)](#arquitectura-del-sistema)
 [![Nodo](https://img.shields.io/badge/Host-WS--01%20%7C%20WSL2-purple)](#entorno-de-ejecucion)
 
-> **Aviso de legado y actualización doctrinal (N6.35):** Este repositorio público se conserva **archivado como registro histórico** de la arquitectura y del paper presentados para CONIITEC 2026. La referencia a la **Constitución DiimeNET v7.2** en la sección 4 fue **sustituida posteriormente por la versión v8.2**; este repositorio no constituye doctrina vigente ni refleja la operación actual de la división.
+> **Aviso de legado y actualización doctrinal (N6.35):** Este repositorio público se conserva como **legado público y registro histórico** de la arquitectura y del paper presentados para CONIITEC 2026. La referencia a la **Constitución DiimeNET v7.2** en la sección 4 fue **sustituida posteriormente por la versión v8.2**; este repositorio no constituye doctrina vigente ni refleja la operación actual de la división.
 
 ---
 
@@ -67,7 +67,7 @@ Conforme a la doctrina DiimeNET, la infraestructura se organiza bajo una separac
 
 ## 4. GOBERNANZA AGÉNTICA Y MUROS DE CONTENCIÓN
 
-Este repositorio implementa las directrices históricas de la **Constitución DiimeNET v7.2** *(nota N6.35: sustituida posteriormente por la Constitución v8.2; se conserva este bloque únicamente como registro histórico del archivo)* y el **Manifiesto de Gobernanza Agéntica v1.0**:
+Este repositorio implementa las directrices históricas de la **Constitución DiimeNET v7.2** *(nota N6.35: sustituida posteriormente por la Constitución v8.2; se conserva este bloque únicamente como legado y registro histórico, y no como doctrina vigente)* y el **Manifiesto de Gobernanza Agéntica v1.0**:
 
 * **Axioma de la Separación:** El agente que implementa código (Coder / Antigravity CLI) tiene prohibido auditarse a sí mismo o modificar los Artefactos Sagrados (`ARCHITECTURE.md`, `RIG.json`). Un rol auditor (Scribe / War Room) certifica los cambios antes de la fusión.
 * **Régimen Financiero Sintético:** Queda estrictamente prohibido el almacenamiento o procesamiento de cifras monetarias reales, información contractual confidencial o PII. Se utilizan variables nominales fijas, bandas porcentuales y multiplicadores abstractos.
