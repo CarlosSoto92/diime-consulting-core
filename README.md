@@ -4,9 +4,10 @@
 [![CONIITEC 2026](https://img.shields.io/badge/CONIITEC%202026-ID%20145%20Aceptado-blue)](https://coniitec.org)
 [![Licencia](https://img.shields.io/badge/IP%20Classification-Public%20Research-green)](#gobernanza-y-propiedad-intelectual)
 [![Status](https://img.shields.io/badge/Architecture-Diime--Ops%20v1.1-orange)](#arquitectura-del-sistema)
-[![Nodo](https://img.shields.io/badge/Host-WS--01%20%7C%20WSL2-purple)](#entorno-de-ejecucion)
 
 > **Aviso de legado y actualización doctrinal (N6.35):** Este repositorio público se conserva como **legado público y registro histórico** de la arquitectura y del paper presentados para CONIITEC 2026. La referencia a la **Constitución DiimeNET v7.2** en la sección 4 fue **sustituida posteriormente por la versión v8.2**; este repositorio no constituye doctrina vigente ni refleja la operación actual de la división.
+
+> **Nota de cifras (diciembre de 2026):** el 60 % es la **estimación del cartel**, construida con semanas estimadas por fase (de 12 a 17 semanas contra 4 a 6); no es una medición controlada. Ninguna herramienta de IA garantiza cero alucinaciones: el método limita las respuestas a las fuentes cargadas, las cita y pone a una persona a revisar cada entrega. El cartel y el guion del audio se conservan como se presentaron en el congreso.
 
 ---
 
@@ -14,11 +15,11 @@
 La consultoría estratégica corporativa enfrenta barreras estructurales de accesibilidad, escalabilidad y elevados costos operativos derivados de ciclos manuales prolongados y una alta dependencia de horas-consultor. **Diime Consulting** resuelve esta ineficiencia mediante la formalización de una arquitectura multi-agente híbrida gobernada por el **Kernel Diime-Ops** y desplegada sobre la infraestructura avanzada de Google.
 
 El sistema articula una cadena tecnológica de tres capas:
-1. **Ingesta Curada y Memoria Documental (Google NotebookLM):** Grounding estricto al 100% sobre manuales, estados sintéticos y marcos regulatorios, eliminando las alucinaciones analíticas.
+1. **Ingesta Curada y Memoria Documental (Google NotebookLM):** Grounding sobre manuales, estados sintéticos y marcos regulatorios: las respuestas se limitan a las fuentes cargadas y las citan.
 2. **Razonamiento Contextual y Extracción Lógica (Google Gemini API & Python):** Inferencia determinista estructurada mediante JSON Schemas para diagnósticos FODA, matrices PESTEL y modelos económicos en tiempo real.
 3. **Superficie de Valor y Despliegue Agéntico (Google Antigravity):** Prototipado y compilación acelerada de interfaces interactivas y Productos Mínimos Viables (MVP) para clientes.
 
-**Resultado de Validación Empírica:** Reducción comprobada de hasta un **60% en los ciclos de entrega de consultoría estratégica**, preservando el rigor metodológico y la soberanía del consultor humano (*Human-in-the-Loop*).
+**Resultado reportado en el cartel:** reducción estimada de hasta un **60% en los ciclos de entrega de consultoría estratégica**, preservando el rigor metodológico y la soberanía del consultor humano (*Human-in-the-Loop*).
 
 ---
 
@@ -117,13 +118,13 @@ diime-consulting-core/
 ## 7. DEMO WEB INTERACTIVA (CONIITEC 2026)
 
 El repositorio incluye una demostración web interactiva autónoma (offline-first, HTML/CSS/JS puro) que ilustra:
-1. La simulación de ingesta curada con NotebookLM (Grounding 100%).
+1. La simulación de ingesta curada con NotebookLM (grounding con citas).
 2. El motor de razonamiento de Gemini estructurando diagnósticos JSON.
 3. El generador dinámico de MVPs de Antigravity.
-4. El simulador paramétrico de compresión temporal del 60%.
+4. El simulador ilustrativo de la compresión temporal estimada en el cartel (hasta 60%).
 
 **Acceso a la Demo en Vivo:**  
-👉 `https://carlossoto92.github.io/diime-consulting-core/`
+👉 [carlossoto92.github.io/diime-consulting-core/coniitec2026/web_demo/](https://carlossoto92.github.io/diime-consulting-core/coniitec2026/web_demo/)
 
 ---
 
