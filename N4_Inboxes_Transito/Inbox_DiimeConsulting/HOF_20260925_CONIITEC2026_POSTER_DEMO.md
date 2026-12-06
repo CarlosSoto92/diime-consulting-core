@@ -25,7 +25,7 @@ La misión ha construido satisfactoriamente la totalidad de los artefactos reque
 
 ## B. Scope
 
-- **Nodo:** WS-01 (WSL2 Linux x86_64).
+- **Nodo:** estación de trabajo local (WSL2 Linux x86_64).
 - **Autoridad:** Carlos Soto Santis (L4).
 - **Modo:** Táctico / Implementación Agéntica.
 - **Límites probados:** Jurisdicción estricta en ramas `feat/*`, escritura exclusiva en `docs/coniitec2026/` y `N4_Inboxes_Transito/`. Núcleo sagrado (`ARCHITECTURE.md` y `RIG.json`) inalterado.
@@ -63,7 +63,7 @@ La misión ha construido satisfactoriamente la totalidad de los artefactos reque
 
 ## H. Security and exposure
 
-- **Identidades involucradas:** `CarlosSoto92` / `WS-01\carlo` / `meshops-ws01`.
+- **Identidades involucradas:** `CarlosSoto92` y dos identidades locales de la estación de trabajo (generalizadas en diciembre de 2026).
 - **Mecanismo de credenciales:** GitHub CLI Token con alcance local limitado.
 - **Alcance del listener:** Ninguno activo en producción.
 - **Exposición pública:** Repositorio en GitHub bajo control de ramas protegidas.

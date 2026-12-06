@@ -2,7 +2,7 @@
   "$schema": "https://diimenet.com/schemas/rig-v1.json",
   "repository": "diime-consulting-core",
   "version": "1.0.0",
-  "node_origin": "WS-01",
+  "node_origin": "estacion-de-trabajo-local",
   "components": [
     {
       "name": "coniitec-deliverables",
